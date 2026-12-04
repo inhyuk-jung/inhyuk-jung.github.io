@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mareh (마레) 개인정보 처리방침</title>
+  <style>
+    :root {
+      --paper: #f3ece0;
+      --ink: #474237;
+      --ink-muted: #7f7766;
+      --line: rgba(110, 104, 86, 0.25);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", sans-serif;
+      line-height: 1.7;
+      padding: 40px 20px 64px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .brand {
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-size: 22px;
+      color: var(--ink-muted);
+      margin: 0 0 6px;
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+    section {
+      margin-bottom: 26px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+    p, li {
+      font-size: 15px;
+      margin: 0 0 8px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 6px 0 0;
+    }
+    a {
+      color: var(--ink);
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">Mareh</p>
+      <h1>개인정보 처리방침</h1>
+      <p class="meta">시행일: 2026년 12월 4일 · 앱 패키지 ID: org.god.mareh</p>
+    </header>
+
+    <section>
+      <h2>1. 총칙</h2>
+      <p>Mareh(이하 "앱")는 사용자의 개인정보를 소중히 여기며, 관련 법령을 준수합니다. 본 앱은 별도의 회원가입이나 로그인 없이 이용할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>2. 처리하는 정보 및 이용 목적</h2>
+      <ul>
+        <li><strong>기도 텍스트(음성 인식 변환 텍스트 포함)</strong>: 기도 내용에 담긴 정서와 색채를 분석해 추상화 작품을 생성하기 위한 목적으로만 전송·처리됩니다.</li>
+        <li><strong>기기 내 저장 정보</strong>: 기도 기록, 생성된 그림 이미지, 달력 대표 이미지 설정, 기도 알림 시간 설정은 사용자의 기기 내부 저장소(IndexedDB 및 localStorage)에만 보관되며 개발자 서버에 저장되지 않습니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. 외부 서비스 연동 및 보관 기간</h2>
+      <p>기도 텍스트 분석을 위해 암호화된 통신(HTTPS)을 통해 Cloudflare Workers 프록시 및 Google Gemini API로 텍스트가 일시 전달될 수 있습니다. 앱 개발자는 사용자의 기도 내용이나 개인을 식별할 수 있는 정보를 별도 데이터베이스에 저장하지 않습니다. 다만, 서비스 남용 방지를 위해 IP 주소 기반의 단기 요청 횟수 제한(Rate Limit)이 메모리 상에서 일시적으로 적용될 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>4. 앱 접근 권한 안내</h2>
+      <ul>
+        <li><strong>마이크 및 음성 인식</strong>: 사용자가 음성으로 기도를 입력할 때 기기 내 음성 인식 기능을 사용하기 위해 필요합니다.</li>
+        <li><strong>알림</strong>: 사용자가 설정한 시간에 기도 리마인더 알림을 보내기 위해 사용됩니다.</li>
+        <li><strong>사진 보관함 / 저장소</strong>: 사용자가 생성된 그림을 기기 갤러리에 직접 저장할 때만 사용됩니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. 제3자 제공 및 광고·추적 도구</h2>
+      <p>본 앱은 제3자에게 사용자의 개인정보를 판매하거나 제공하지 않으며, 광고 SDK 또는 사용자 행동 추적 분석 도구를 포함하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2>6. 이용자의 권리 및 삭제 방법</h2>
+      <p>모든 기록은 사용자의 기기 내부에만 저장되므로, 앱 내 보관함 삭제 기능 또는 앱 삭제를 통해 언제든지 모든 데이터를 즉시 파기할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>7. 문의처</h2>
+      <p>개인정보 처리방침과 관련한 문의사항은 아래 이메일로 연락해 주세요.</p>
+      <p>이메일: <a href="mailto:jihsss93@gmail.com">jihsss93@gmail.com</a></p>
+    </section>
+
+    <footer>
+      Mareh (마레) · org.god.mareh
+    </footer>
+  </main>
+</body>
+</html>
