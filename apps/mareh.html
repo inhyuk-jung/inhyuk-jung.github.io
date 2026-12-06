@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>마레 (Mareh) | Inhyuk Jung</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f3ece0;
+            --text-primary: #474237;
+            --text-secondary: #6e6759;
+            --glass-bg: rgba(255, 255, 255, 0.52);
+            --glass-border: rgba(110, 104, 86, 0.22);
+            --nav-bg: rgba(243, 236, 224, 0.85);
+        }
+
+        .logo,
+        .logo a,
+        .nav-links a,
+        .back-link {
+            -webkit-text-fill-color: initial;
+            color: #474237;
+            background: none;
+        }
+
+        .back-link {
+            border-color: rgba(71, 66, 55, 0.25);
+        }
+
+        .back-link:hover {
+            background: rgba(71, 66, 55, 0.08);
+            color: #2b2720;
+        }
+
+        .store-button.android {
+            color: #fff !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+        <header class="app-header reveal">
+            <a href="index.html" class="back-link">← Back to Projects</a>
+            <h1>마레 (Mareh)</h1>
+            <p style="color: var(--text-secondary); margin-top: 1rem; font-size: 1.2rem;">기도 기록과 그림 묵상</p>
+            <div class="store-buttons" style="margin-top: 2rem;">
+                <a href="https://play.google.com/store/apps/details?id=org.god.mareh" target="_blank"
+                    class="store-button android">▶ Google Play</a>
+            </div>
+        </header>
+        <div class="app-content reveal">
+            <div
+                style="background: var(--glass-bg); border-radius: 20px; padding: 2rem; border: 1px solid var(--glass-border);">
+                <div class="app-image">
+                    <img src="../assets/images/apps/mareh_preview.png" alt="Mareh App Preview"
+                        style="border-radius: 14px;">
+                </div>
+                <article style="color: var(--text-secondary); line-height: 1.8;">
+                    <h2>Summary</h2>
+                    <p style="margin: 1.5rem 0;">
+                        히브리어 '마레'는 '모습, 형상, 환상'을 뜻합니다.<br>
+                        마레(Mareh)는 보이지 않는 기도의 고백이 빛과 색의 형상으로 드러나는 조용한 기도 기록 및 묵상 공간입니다.
+                        목소리로 고백한 오늘의 기도를 고요한 추상화 작품과 어울리는 성경 말씀으로 간직해 보세요.
+                    </p>
+                    <h2>Key Features</h2>
+                    <ul style="margin: 1.5rem 0; padding-left: 1.2rem;">
+                        <li><strong>음성으로 남기는 기도 기록</strong>: 복잡한 입력 없이 '기도 시작'을 누르고 목소리로 편안히 고백</li>
+                        <li><strong>기도의 결을 담은 추상 회화와 말씀</strong>: 애통·회개·간구·내려놓음·감사·평안의 흐름을 색채와 붓질로 표현</li>
+                        <li><strong>기도 달력과 보관함</strong>: 날짜별 기도 그림을 한눈에 돌아보고 대표 작품 지정 및 이미지 저장 지원</li>
+                        <li><strong>조용한 기도 알림 &amp; 기기 내 보관</strong>: 회원가입 없이 모든 기록을 사용자 기기 내부에만 안전하게 보관</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </main>
+    <footer style="margin-top: 100px;">
+        <div class="container">
+            <p>&copy; 2026 Jung Inhyuk. Built with passion.</p>
+        </div>
+    </footer>
+    <script src="../main.js"></script>
+</body>
+
+</html>
