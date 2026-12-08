@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
         name: '마레 (Mareh)',
         desc: '기도 기록과 그림 묵상',
         icon: '../assets/images/apps/mareh_logo.png',
-        tags: ['Android']
+        tags: ['Android', 'iOS']
       },
       {
         url: 'noah.html',
